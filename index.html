@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Patil's Dental Clinic | Trusted Dentist in Chikhali</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fbfd;
+color:#1e293b;
+overflow-x:hidden;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+background:rgba(255,255,255,0.95);
+backdrop-filter:blur(12px);
+box-shadow:0 2px 20px rgba(0,0,0,0.08);
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+}
+
+.logo{
+font-size:1.5rem;
+font-weight:800;
+color:#0f766e;
+}
+
+.logo span{
+color:#14b8a6;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+font-weight:500;
+color:#334155;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#0f766e;
+}
+
+.cta-btn{
+background:#0f766e;
+color:white;
+padding:12px 24px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.cta-btn:hover{
+transform:translateY(-2px);
+background:#115e59;
+}
+
+/* HERO */
+
+.hero{
+padding-top:140px;
+padding-bottom:100px;
+background:
+linear-gradient(rgba(15,118,110,.88),
+rgba(20,184,166,.82)),
+url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1800&q=80');
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero-content{
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+gap:50px;
+}
+
+.hero-left h1{
+font-size:3.7rem;
+line-height:1.15;
+font-weight:800;
+margin-bottom:20px;
+}
+
+.hero-left p{
+font-size:1.1rem;
+opacity:.95;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.hero-buttons{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.btn-primary{
+background:white;
+color:#0f766e;
+padding:14px 28px;
+border-radius:50px;
+text-decoration:none;
+font-weight:700;
+}
+
+.btn-secondary{
+border:2px solid white;
+color:white;
+padding:14px 28px;
+border-radius:50px;
+text-decoration:none;
+font-weight:700;
+}
+
+.hero-card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(20px);
+padding:35px;
+border-radius:25px;
+}
+
+.hero-card h3{
+font-size:1.5rem;
+margin-bottom:20px;
+}
+
+.rating{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:1.2rem;
+font-weight:700;
+margin-bottom:20px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+
+.stat-box{
+background:white;
+padding:20px;
+border-radius:18px;
+text-align:center;
+color:#0f172a;
+}
+
+.stat-box h2{
+color:#0f766e;
+font-size:2rem;
+}
+
+.stat-box p{
+font-size:.9rem;
+}
+
+/* TRUST BAR */
+
+.trust-bar{
+padding:30px 0;
+background:white;
+box-shadow:0 2px 15px rgba(0,0,0,0.04);
+}
+
+.trust-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+text-align:center;
+}
+
+.trust-item{
+padding:15px;
+}
+
+.trust-item h3{
+color:#0f766e;
+margin-bottom:8px;
+}
+
+/* ABOUT */
+
+.about{
+padding:100px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-title h2{
+font-size:2.8rem;
+color:#0f172a;
+margin-bottom:10px;
+}
+
+.section-title p{
+color:#64748b;
+}
+
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about-img img{
+width:100%;
+border-radius:25px;
+}
+
+.about-content h3{
+font-size:2rem;
+margin-bottom:20px;
+color:#0f172a;
+}
+
+.about-content p{
+line-height:1.9;
+margin-bottom:20px;
+color:#475569;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+margin-top:25px;
+}
+
+.feature{
+background:#ecfeff;
+padding:15px;
+border-radius:12px;
+font-weight:600;
+}
+
+/* SERVICES */
+
+.services{
+padding:100px 0;
+background:#f1f5f9;
+}
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.service-card{
+background:white;
+padding:30px;
+border-radius:20px;
+transition:.3s;
+}
+
+.service-card:hover{
+transform:translateY(-8px);
+}
+
+.service-icon{
+font-size:2.5rem;
+margin-bottom:15px;
+}
+
+.service-card h3{
+margin-bottom:12px;
+color:#0f172a;
+}
+
+.service-card p{
+color:#64748b;
+line-height:1.8;
+}
+
+@media(max-width:900px){
+
+.hero-content,
+.about-grid{
+grid-template-columns:1fr;
+}
+
+.hero-left h1{
+font-size:2.5rem;
+}
+
+.services-grid{
+grid-template-columns:1fr;
+}
+
+.trust-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.nav-links{
+display:none;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="container navbar">
+
+<div class="logo">
+Dr. Patil<span> Dental Clinic</span>
+</div>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<a href="tel:7420013010" class="cta-btn">
+Call Now
+</a>
+
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div class="hero-left">
+
+<h1>
+Healthy Smiles Start With Trusted Dental Care
+</h1>
+
+<p>
+Experience comfortable, affordable and modern dental treatments at Dr. Patil's Dental Clinic. Trusted by hundreds of patients across Chikhali and Pimpri-Chinchwad.
+</p>
+
+<div class="hero-buttons">
+<a href="#contact" class="btn-primary">Book Appointment</a>
+<a href="tel:7420013010" class="btn-secondary">Call 7420013010</a>
+</div>
+
+</div>
+
+<div class="hero-card">
+
+<h3>Trusted By Local Families</h3>
+
+<div class="rating">
+⭐⭐⭐⭐⭐ 4.9/5 Rating
+</div>
+
+<div class="stats">
+
+<div class="stat-box">
+<h2>376+</h2>
+<p>Google Reviews</p>
+</div>
+
+<div class="stat-box">
+<h2>1000+</h2>
+<p>Happy Patients</p>
+</div>
+
+<div class="stat-box">
+<h2>10+</h2>
+<p>Dental Services</p>
+</div>
+
+<div class="stat-box">
+<h2>4.9★</h2>
+<p>Patient Satisfaction</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="trust-bar">
+<div class="container trust-grid">
+
+<div class="trust-item">
+<h3>Root Canal</h3>
+<p>Painless Treatment</p>
+</div>
+
+<div class="trust-item">
+<h3>Dental Implants</h3>
+<p>Advanced Solutions</p>
+</div>
+
+<div class="trust-item">
+<h3>Wisdom Tooth</h3>
+<p>Safe Extraction</p>
+</div>
+
+<div class="trust-item">
+<h3>Teeth Cleaning</h3>
+<p>Professional Care</p>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+
+<div class="container">
+
+<div class="section-title">
+<h2>About Our Clinic</h2>
+<p>Professional, Caring and Affordable Dental Care</p>
+</div>
+
+<div class="about-grid">
+
+<div class="about-img">
+<img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1000&q=80">
+</div>
+
+<div class="about-content">
+
+<h3>Your Trusted Dental Partner</h3>
+
+<p>
+Dr. Patil's Dental Clinic is dedicated to providing high-quality dental treatments with a patient-first approach. Our focus is on delivering comfortable, affordable, and effective dental care for individuals and families.
+</p>
+
+<p>
+With hundreds of positive patient reviews and a strong local reputation, we strive to make every visit stress-free and every smile healthier.
+</p>
+
+<div class="features">
+
+<div class="feature">✓ 4.9 Star Rating</div>
+<div class="feature">✓ Caring Staff</div>
+<div class="feature">✓ Modern Equipment</div>
+<div class="feature">✓ Affordable Care</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="services" id="services">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Our Services</h2>
+<p>Comprehensive Dental Solutions For Every Smile</p>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+<div class="service-icon">🦷</div>
+<h3>Root Canal Treatment</h3>
+<p>Comfortable and effective treatment to save damaged teeth.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">😁</div>
+<h3>Teeth Cleaning</h3>
+<p>Professional cleaning for healthier gums and brighter smiles.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">🪥</div>
+<h3>Dental Implants</h3>
+<p>Permanent and natural-looking tooth replacement solutions.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">✨</div>
+<h3>Smile Makeover</h3>
+<p>Enhance confidence with cosmetic dental treatments.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">🦷</div>
+<h3>Wisdom Tooth Removal</h3>
+<p>Safe and efficient extraction procedures.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">👨‍👩‍👧</div>
+<h3>Family Dentistry</h3>
+<p>Comprehensive dental care for patients of all ages.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section style="padding:100px 0;background:white;">
+<div class="container">
+
+<div class="section-title">
+<h2>What Our Patients Say</h2>
+<p>Trusted by hundreds of happy patients</p>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+<h3>⭐⭐⭐⭐⭐</h3>
+<p>"The wisdom tooth extraction was smooth and painless. Doctor explained everything clearly and made me feel comfortable."</p>
+<br>
+<strong>– Shital Holkar</strong>
+</div>
+
+<div class="service-card">
+<h3>⭐⭐⭐⭐⭐</h3>
+<p>"Professional staff, clean environment and excellent treatment. Very satisfied with my root canal treatment."</p>
+<br>
+<strong>– Suman Singh</strong>
+</div>
+
+<div class="service-card">
+<h3>⭐⭐⭐⭐⭐</h3>
+<p>"Friendly doctor and caring staff. Highly recommend Dr. Patil's Dental Clinic."</p>
+<br>
+<strong>– Uday Hajare</strong>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section style="padding:100px 0;background:#f1f5f9;">
+<div class="container">
+
+<div class="section-title">
+<h2>Why Choose Us</h2>
+<p>Quality Dental Care You Can Trust</p>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+<h3>⭐ 4.9 Rating</h3>
+<p>376+ positive reviews from satisfied patients.</p>
+</div>
+
+<div class="service-card">
+<h3>🦷 Modern Treatments</h3>
+<p>Advanced dental procedures with patient comfort in mind.</p>
+</div>
+
+<div class="service-card">
+<h3>💰 Affordable Care</h3>
+<p>Quality treatment at reasonable prices.</p>
+</div>
+
+<div class="service-card">
+<h3>👨‍⚕️ Experienced Care</h3>
+<p>Focused on delivering reliable dental solutions.</p>
+</div>
+
+<div class="service-card">
+<h3>🧼 Hygienic Environment</h3>
+<p>Clean and safe clinical standards.</p>
+</div>
+
+<div class="service-card">
+<h3>❤️ Patient First</h3>
+<p>Every treatment plan is personalized for your needs.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- COUNTERS -->
+
+<section style="padding:80px 0;background:#0f766e;color:white;">
+<div class="container">
+
+<div class="trust-grid">
+
+<div>
+<h2 class="counter" data-target="376">0</h2>
+<p>Google Reviews</p>
+</div>
+
+<div>
+<h2 class="counter" data-target="1000">0</h2>
+<p>Happy Patients</p>
+</div>
+
+<div>
+<h2 class="counter" data-target="10">0</h2>
+<p>Dental Services</p>
+</div>
+
+<div>
+<h2 class="counter" data-target="4.9">0</h2>
+<p>Average Rating</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- FAQ -->
+
+<section style="padding:100px 0;background:white;">
+<div class="container">
+
+<div class="section-title">
+<h2>Frequently Asked Questions</h2>
+</div>
+
+<div class="service-card" style="margin-bottom:20px;">
+<h3>Is Root Canal Treatment Painful?</h3>
+<p>Modern root canal procedures are comfortable and performed with proper anesthesia.</p>
+</div>
+
+<div class="service-card" style="margin-bottom:20px;">
+<h3>Do You Provide Dental Implants?</h3>
+<p>Yes, we provide advanced dental implant solutions.</p>
+</div>
+
+<div class="service-card">
+<h3>How Can I Book An Appointment?</h3>
+<p>You can call us directly or submit the contact form below.</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" style="padding:100px 0;background:#f8fbfd;">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Book An Appointment</h2>
+<p>Get in touch with us today</p>
+</div>
+
+<div class="about-grid">
+
+<div>
+
+<form style="display:flex;flex-direction:column;gap:15px;">
+
+<input type="text" placeholder="Your Name" style="padding:15px;border:none;border-radius:12px;">
+
+<input type="tel" placeholder="Phone Number" style="padding:15px;border:none;border-radius:12px;">
+
+<input type="email" placeholder="Email Address" style="padding:15px;border:none;border-radius:12px;">
+
+<textarea rows="5" placeholder="Message" style="padding:15px;border:none;border-radius:12px;"></textarea>
+
+<button type="submit" class="cta-btn" style="border:none;cursor:pointer;">
+Book Appointment
+</button>
+
+</form>
+
+</div>
+
+<div>
+
+<h3 style="margin-bottom:20px;">Visit Our Clinic</h3>
+
+<p>
+📍 Dr. Patil's Dental Clinic<br>
+Shivam Market, Chikhali Akurdi Rd,<br>
+Near Sane Chowk,<br>
+Pimpri-Chinchwad, Maharashtra 411019
+</p>
+
+<br>
+
+<p>
+📞 7420013010
+</p>
+
+<br>
+
+<p>
+🕒 Open Daily
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GOOGLE MAP -->
+
+<section>
+
+<iframe
+src="https://maps.google.com/maps?q=Dr%20Patil%20Dental%20Clinic%20Chikhali&t=&z=15&ie=UTF8&iwloc=&output=embed"
+width="100%"
+height="450"
+style="border:0;"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer style="background:#0f172a;color:white;padding:50px 0;text-align:center;">
+
+<h3>Dr. Patil's Dental Clinic</h3>
+
+<p style="margin-top:15px;">
+Healthy Smiles Start Here
+</p>
+
+<p style="margin-top:20px;color:#94a3b8;">
+© 2026 Dr. Patil's Dental Clinic. All Rights Reserved.
+</p>
+
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+
+<a href="https://wa.me/917420013010"
+target="_blank"
+style="
+position:fixed;
+bottom:25px;
+right:25px;
+width:65px;
+height:65px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:34px;
+text-decoration:none;
+z-index:9999;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+animation:float 2s infinite;
+">
+💬 </a>
+
+<style>
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-8px);}
+100%{transform:translateY(0);}
+}
+
+.counter{
+font-size:3rem;
+font-weight:800;
+}
+
+</style>
+
+<script>
+
+const counters=document.querySelectorAll('.counter');
+
+counters.forEach(counter=>{
+
+const update=()=>{
+
+const target=+counter.getAttribute('data-target');
+const count=+counter.innerText;
+
+const increment=target/100;
+
+if(count<target){
+
+counter.innerText=Math.ceil(count+increment);
+
+setTimeout(update,20);
+
+}else{
+
+counter.innerText=target;
+
+}
+
+}
+
+update();
+
+});
+
+</script>
+
+</body>
+</html>
